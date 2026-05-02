@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đặc Sản Vĩnh Long - Bình Đại</title>
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; line-height: 1.6; margin: 0; background-color: #fdfdfd; color: #333; }
+        header {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://vcdn1-du-lich.vnecdn.net/2022/05/26/1-1653556041-3818-1653556066.jpg');
+            background-size: cover; background-position: center; color: white; padding: 60px 20px; text-align: center;
+        }
+        nav { background-color: #2c3e50; padding: 10px; text-align: center; position: sticky; top: 0; z-index: 1000; }
+        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
+        nav a:hover { color: #e67e22; }
+        section { max-width: 1000px; margin: 20px auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        /* CSS cho lưới sản phẩm */
+        .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin-top: 20px; }
+        .product-item { border: 1px solid #eee; border-radius: 8px; overflow: hidden; text-align: center; transition: 0.3s; }
+        .product-item:hover { transform: translateY(-5px); box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        .product-item img { width: 100%; height: 180px; object-fit: cover; }
+        .product-item h3 { font-size: 18px; margin: 10px 0; color: #d35400; }
+        .product-item p { font-size: 14px; padding: 0 10px 15px; color: #666; }
+        /* CSS cho Form */
+        form { display: grid; gap: 15px; max-width: 600px; margin: 0 auto; }
+        label { font-weight: bold; margin-bottom: 5px; display: block; }
+        input, select, textarea { width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 4px; box-sizing: border-box; font-size: 14px; }
+        textarea { height: 80px; resize: vertical; }
+        button { background-color: #ae2727; color: white; padding: 15px; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; font-weight: bold; width: 100%; }
+        button:hover { background-color: #912123; }
+        .group-title { color: #d35400; border-bottom: 2px solid #eee; padding-bottom: 5px; margin-top: 10px; text-align: center; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ĐẶC SẢN KHÔ & HẢI SẢN TƯƠI</h1>
+        <p>Hương vị mặn mòi từ vùng biển Bình Đại - Giao hàng tận nơi toàn quốc</p>
+    </header>
+    <nav>
+        <a href="#trang-chu">Trang Chủ</a>
+        <a href="#san-pham">Sản Phẩm</a>
+        <a href="#dat-hang">Đặt Hàng Ngay</a>
+    </nav>
+    <section id="san-pham">
+        <h2 class="group-title">SẢN PHẨM NỔI BẬT</h2>
+        <div class="product-grid">
+            <div class="product-item">
+                <img src="https://sinifoods.com/static/product/2020/0415/du-xe-1-nang-sl1-376_thumb_600x0.jpg" alt="Khô cá đù">
+                <h3>Khô Cá Đù Xẻ</h3>
+                <p>Cá tươi xẻ phơi nắng tự nhiên, thịt ngọt, dai vừa phải.</p>
+            </div>
+            <div class="product-item">
+                <img src="https://static.hotdeal.vn/images/928/928218/500x500/228476-500-gr-kho-ca-ngat-tam-tieu-duong-giao-hang-tan-noi.jpg" alt="Khô cá ngát">
+                <h3>Khô Cá Ngát</h3>
+                <p>Tẩm ướp tỏi ớt cay nồng, đậm đà đưa cơm.</p>
+            </div>
+            <div class="product-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJrkJnaMmrAA9sqvk05mwc4vvIliTAz5MJ9w&s" alt="Khô cá chỉ vàng">
+                <h3>Khô Cá Chỉ Vàng</h3>
+                <p>Loại 1 cao cấp, tẩm vị vừa ăn, nướng cực thơm.</p>
+            </div>
+            <div class="product-item">
+                <img src="https://cdn.tgdd.vn/2021/03/CookProduct/20-1200x676-3.jpg" alt="Mực ống trứng">
+                <h3>Mực Ống Trứng</h3>
+                <p>Mực tươi cấp đông ngay tại tàu, đầy trứng béo ngậy.</p>
+            </div>
+            <div class="product-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT3tdxJSUPuIv3S90Sip831AsmLE7CuDo89Rg&s" alt="Mực nang">
+                <h3>Mực Nang Tươi</h3>
+                <p>Thịt dày, giòn sần sật, phù hợp xào hoặc ăn lẩu.</p>
+            </div>
+            <div class="product-item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSUg0SS2zJrpbjdupOpQyoOU4nujc1mm2-0Nw&s" alt="Mực tua kẽm">
+                <h3>Mực Tua Kẽm</h3>
+                <p>Sản phẩm đặc trưng, giòn ngọt, giàu dinh dưỡng.</p>
+            </div>
+        </div>
+    </section>
+    <section id="dat-hang">
+        <h2 class="group-title">BIỂU MẪU ĐẶT HÀNG</h2>
+        <form action="#" method="post">
+            <div>
+                <label for="fullname">Họ và tên khách hàng:</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Nhập đầy đủ họ tên" required>
+            </div>
+            <div>
+                <label for="phone">Số điện thoại liên lạc:</label>
+                <input type="tel" id="phone" name="phone" placeholder="Ví dụ: 0912345678" required>
+            </div>
+            <div>
+                <label for="product">Chọn loại đặc sản:</label>
+                <select id="product" name="product">
+                    <optgroup label="Đặc sản khô">
+                        <option value="kho-ca-loc">Khô cá đù xẻ</option>
+                        <option value="kho-ca-tra">Khô cá ngát ướp tỏi ớt</option>
+                        <option value="chi_vang">Khô chỉ vàng ướp gia vị</option>
+                    </optgroup>
+                    <optgroup label="Hải sản tươi sống">
+                        <option value="muc">Mực ống trứng</option>
+                        <option value="muc_nang">Mực nang tươi xanh</option>
+                        <option value="tua_kem">Mực tua kẽm</option>
+                    </optgroup>
+                </select>
+            </div>
+            <div>
+                <label for="quantity">Số lượng (Kg/Gói):</label>
+                <input type="number" id="quantity" name="quantity" min="1" max="50" value="1">
+            </div>
+            <div>
+                <label for="address">Địa chỉ giao hàng chi tiết:</label>
+                <textarea id="address" name="address" placeholder="Số nhà, tên đường, xã/phường..."></textarea>
+            </div>
+            <button type="submit">XÁC NHẬN GỬI ĐƠN HÀNG</button>
+        </form>
+    </section>
+    <section id="phan-hoi-cua-hang">
+        <h2 class="group-title">PHẢN HỒI CỦA CỬA HÀNG</h2>
+        <div style="background: #f9f9f9; padding: 10px; border-left: 4px solid #d35400; margin-bottom: 20px;">
+            <p><strong>Khách hàng Nguyễn Thị Thu Hồng:</strong> "Khô chỉ vàng rất ngon, vị vừa ăn, giao hàng nhanh!"</p>
+        </div>
+        <form action="/gui-phan-hoi" method="post">
+            <div>
+                <label for="admin-name">Tên nhân viên phản hồi:</label>
+                <input type="text" id="admin-name" name="admin_name" value="Quản trị viên Cửa hàng" readonly style="background-color: #eee;">
+            </div>
+            <div>
+                <label for="reply-content">Nội dung phản hồi khách hàng:</label>
+                <textarea id="reply-content" name="reply_content" placeholder="Cảm ơn khách hàng đã tin tưởng!" required></textarea>
+            </div>
+            <div>
+                <label for="status">Trạng thái xử lý:</label>
+                <select id="status" name="status">
+                    <option value="da-tiep-nhan">Đã tiếp nhận đánh giá</option>
+                    <option value="da-giai-quyet">Đã giải quyết khiếu nại</option>
+                    <option value="can-lien-he">Cần gọi điện hỗ trợ</option>
+                </select>
+            </div>
+            <button type="submit" style="background-color: #3498db;">GỬI PHẢN HỒI CHO KHÁCH</button>
+        </form>
+    </section>
+</body>
+</html>
+
+ 
